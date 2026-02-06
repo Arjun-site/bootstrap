@@ -3,3 +3,69 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    visibility: hidden;
+}
+
+.outer-div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    background-color: yellow;
+}
+
+.logo img {
+    height: 70px;
+
+}
+
+.nav-menus {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-menus a {
+    font-size: 1.8rem;
+    text-decoration: none;
+}
+
+/* search logo */
+.search-box {
+    position: relative;
+    width: 250px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 35px 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+    cursor: pointer;
+}
+
+/* crousel  */
+.carousel-item img {
+    height: 900px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.carousel-item {
+    transition: transform 1s ease-in-out;
+}
+
+/* model  */
+.modal-content {
+    height: 400px;
+    background-color: rgb(157, 92, 30);
+}
